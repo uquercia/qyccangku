@@ -1,0 +1,16 @@
+{
+  "metrics_used": [
+    "Accuracy",
+    "Precision",
+    "Recall",
+    "F1-Score",
+    "ROC-AUC"
+  ],
+  "primary_metric": "F1-Score",
+  "secondary_metric": "ROC-AUC",
+  "model_compare_csv": "D:\\PythonProject3\\机器学习期末考核\\第9章数据预处理\\week14\\results\\model_compare_week14.csv",
+  "confusion_matrix_csv_test": "D:\\PythonProject3\\机器学习期末考核\\第9章数据预处理\\week14\\results\\confusion_matrices_test.csv",
+  "roc_curve_test_png": "D:\\PythonProject3\\机器学习期末考核\\第9章数据预处理\\week14\\results\\roc_test.png",
+  "pr_curve_test_png": "D:\\PythonProject3\\机器学习期末考核\\第9章数据预处理\\week14\\results\\pr_test.png",
+  "tuning": {}
+}

@@ -1,0 +1,4 @@
+﻿model,split,tn,fp,fn,tp
+Logistic Regression,test,716,60,80,644
+Random Forest,test,737,39,62,662
+Extra Trees,test,747,29,42,682

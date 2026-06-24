@@ -1,0 +1,23 @@
+{
+  "random_state": 42,
+  "split_ratio": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "row_count": 202599,
+  "splits": {
+    "train": {
+      "rows": 141819,
+      "smiling_positive_rate": 0.4820792700554933
+    },
+    "val": {
+      "rows": 30390,
+      "smiling_positive_rate": 0.48206646923330043
+    },
+    "test": {
+      "rows": 30390,
+      "smiling_positive_rate": 0.48209937479434023
+    }
+  }
+}

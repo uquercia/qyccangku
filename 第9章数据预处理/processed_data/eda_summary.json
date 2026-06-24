@@ -1,0 +1,63 @@
+{
+  "row_count": 202599,
+  "column_count": 67,
+  "smiling_positive_rate": 0.48208036564839907,
+  "male_positive_rate": 0.41675427815537097,
+  "top_10_attribute_positive_rates": {
+    "No_Beard": 0.83494,
+    "Young": 0.773617,
+    "Attractive": 0.512505,
+    "Mouth_Slightly_Open": 0.483428,
+    "Wearing_Lipstick": 0.472436,
+    "High_Cheekbones": 0.455032,
+    "Male": 0.416754,
+    "Heavy_Makeup": 0.386922,
+    "Wavy_Hair": 0.319567,
+    "Oval_Face": 0.284143
+  },
+  "bottom_10_attribute_positive_rates": {
+    "Goatee": 0.062764,
+    "Chubby": 0.057567,
+    "Sideburns": 0.056511,
+    "Blurry": 0.050899,
+    "Wearing_Hat": 0.04846,
+    "Double_Chin": 0.046688,
+    "Pale_Skin": 0.042947,
+    "Gray_Hair": 0.04195,
+    "Mustache": 0.041545,
+    "Bald": 0.022443
+  },
+  "top_15_smiling_correlations": {
+    "mouth_width": 0.721807,
+    "High_Cheekbones": 0.683497,
+    "eye_mouth_ratio": -0.605997,
+    "Mouth_Slightly_Open": 0.536379,
+    "eye_distance": 0.470636,
+    "positive_attr_count": 0.469297,
+    "nose_to_mouth": -0.394488,
+    "nose_to_eyes": 0.249453,
+    "Rosy_Cheeks": 0.22101,
+    "Oval_Face": 0.205818,
+    "Wearing_Lipstick": 0.181631,
+    "Heavy_Makeup": 0.176627,
+    "Wearing_Earrings": 0.170255,
+    "Attractive": 0.147845,
+    "Male": -0.138366
+  },
+  "generated_figures": [
+    "ch9_week12_01_smiling_distribution.png",
+    "ch9_week12_02_attribute_positive_rates.png",
+    "ch9_week12_03_attribute_correlation_heatmap.png",
+    "ch9_week12_04_geometric_distributions.png",
+    "ch9_week12_05_geometric_boxplots.png",
+    "ch9_week12_06_gender_attribute_compare.png",
+    "ch9_week12_07_stat_feature_distributions.png",
+    "ch9_week12_08_area_eye_scatter.png"
+  ],
+  "feature_group_sizes": {
+    "attr_features": 39,
+    "geo_features": 12,
+    "stat_features": 3,
+    "selected_features": 52
+  }
+}

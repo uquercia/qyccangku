@@ -1,0 +1,56 @@
+{
+  "Logistic Regression": {
+    "initial_hyperparams": {
+      "scaler": "StandardScaler",
+      "C": 1.0,
+      "max_iter": 1000,
+      "class_weight": "balanced",
+      "solver": "lbfgs"
+    },
+    "best_hyperparams": {
+      "C": 0.5,
+      "max_iter": 1000,
+      "class_weight": "balanced",
+      "solver": "lbfgs"
+    },
+    "selection_metric": "验证集F1-Score"
+  },
+  "Random Forest": {
+    "initial_hyperparams": {
+      "n_estimators": 120,
+      "max_depth": 10,
+      "min_samples_split": 10,
+      "min_samples_leaf": 5,
+      "class_weight": "balanced_subsample",
+      "n_jobs": -1
+    },
+    "best_hyperparams": {
+      "n_estimators": 180,
+      "max_depth": 14,
+      "min_samples_split": 8,
+      "min_samples_leaf": 3,
+      "class_weight": "balanced_subsample",
+      "n_jobs": -1
+    },
+    "selection_metric": "验证集F1-Score"
+  },
+  "Extra Trees": {
+    "initial_hyperparams": {
+      "n_estimators": 160,
+      "max_depth": null,
+      "min_samples_split": 10,
+      "min_samples_leaf": 2,
+      "class_weight": "balanced_subsample",
+      "n_jobs": -1
+    },
+    "best_hyperparams": {
+      "n_estimators": 160,
+      "max_depth": null,
+      "min_samples_split": 10,
+      "min_samples_leaf": 2,
+      "class_weight": "balanced_subsample",
+      "n_jobs": -1
+    },
+    "selection_metric": "验证集F1-Score"
+  }
+}

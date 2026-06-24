@@ -1,0 +1,246 @@
+{
+  "data_dir": "G:\\机器学习\\机器学习\\机器学习期末\\机器学习期末考核数据集\\第9章 数据集",
+  "declared_rows": 202599,
+  "loaded_rows": {
+    "attributes": 202599,
+    "identity": 202599,
+    "bbox": 202599,
+    "landmarks": 202599,
+    "merged": 202599
+  },
+  "archive_info": [
+    {
+      "name": "机器学习实验课程期末报告 第9章-Eval.7z",
+      "size_bytes": 46724,
+      "size_human": "45.63 KB"
+    },
+    {
+      "name": "机器学习实验课程期末报告 第9章-Img文件夹中的img_a.7z",
+      "size_bytes": 11587679899,
+      "size_human": "10.79 GB"
+    },
+    {
+      "name": "机器学习实验课程期末报告 第9章-Img文件夹中的img_a.zip",
+      "size_bytes": 1443490838,
+      "size_human": "1.34 GB"
+    },
+    {
+      "name": "机器学习实验课程期末报告 第9章-Img文件夹中的img_celeba.7z",
+      "size_bytes": 10191703819,
+      "size_human": "9.49 GB"
+    }
+  ],
+  "clean_metrics": [
+    {
+      "table": "attributes",
+      "rows_before": 202599,
+      "rows_after": 202599,
+      "full_duplicates_removed": 0,
+      "image_id_duplicates_removed": 0
+    },
+    {
+      "table": "identity",
+      "rows_before": 202599,
+      "rows_after": 202599,
+      "full_duplicates_removed": 0,
+      "image_id_duplicates_removed": 0
+    },
+    {
+      "table": "bbox",
+      "rows_before": 202599,
+      "rows_after": 202599,
+      "full_duplicates_removed": 0,
+      "image_id_duplicates_removed": 0
+    },
+    {
+      "table": "landmarks",
+      "rows_before": 202599,
+      "rows_after": 202599,
+      "full_duplicates_removed": 0,
+      "image_id_duplicates_removed": 0
+    }
+  ],
+  "missing_before": {
+    "attributes": {
+      "table": "attributes",
+      "total_missing": 0,
+      "missing_columns": {}
+    },
+    "identity": {
+      "table": "identity",
+      "total_missing": 0,
+      "missing_columns": {}
+    },
+    "bbox": {
+      "table": "bbox",
+      "total_missing": 0,
+      "missing_columns": {}
+    },
+    "landmarks": {
+      "table": "landmarks",
+      "total_missing": 0,
+      "missing_columns": {}
+    }
+  },
+  "missing_after": {
+    "attributes": {
+      "table": "attributes",
+      "total_missing": 0,
+      "missing_columns": {}
+    },
+    "identity": {
+      "table": "identity",
+      "total_missing": 0,
+      "missing_columns": {}
+    },
+    "bbox": {
+      "table": "bbox",
+      "total_missing": 0,
+      "missing_columns": {}
+    },
+    "landmarks": {
+      "table": "landmarks",
+      "total_missing": 0,
+      "missing_columns": {}
+    }
+  },
+  "fill_changes": {
+    "attributes": {},
+    "identity": {},
+    "bbox": {},
+    "landmarks": {}
+  },
+  "alignment_report": [
+    {
+      "table": "identity",
+      "missing_from_table": 0,
+      "extra_in_table": 0
+    },
+    {
+      "table": "bbox",
+      "missing_from_table": 0,
+      "extra_in_table": 0
+    },
+    {
+      "table": "landmarks",
+      "missing_from_table": 0,
+      "extra_in_table": 0
+    }
+  ],
+  "bbox_anomaly_summary": {
+    "x1": {
+      "negative_to_zero": 0
+    },
+    "y1": {
+      "negative_to_zero": 0
+    },
+    "width": {
+      "non_positive_replaced": 1,
+      "replacement_value": 164.0,
+      "iqr_clip_lower": -183.0,
+      "iqr_clip_upper": 524.0,
+      "iqr_clip_changed": 6223
+    },
+    "height": {
+      "non_positive_replaced": 1,
+      "replacement_value": 227.0,
+      "iqr_clip_lower": -254.0,
+      "iqr_clip_upper": 726.0,
+      "iqr_clip_changed": 6182
+    }
+  },
+  "landmark_anomaly_summary": {
+    "lefteye_x": {
+      "negative_replaced": 0,
+      "iqr_clip_lower": 62.0,
+      "iqr_clip_upper": 76.0,
+      "iqr_clip_changed": 1189
+    },
+    "lefteye_y": {
+      "negative_replaced": 0,
+      "iqr_clip_lower": 108.0,
+      "iqr_clip_upper": 115.0,
+      "iqr_clip_changed": 2098
+    },
+    "righteye_x": {
+      "negative_replaced": 0,
+      "iqr_clip_lower": 101.0,
+      "iqr_clip_upper": 115.0,
+      "iqr_clip_changed": 1162
+    },
+    "righteye_y": {
+      "negative_replaced": 0,
+      "iqr_clip_lower": 108.0,
+      "iqr_clip_upper": 115.0,
+      "iqr_clip_changed": 2371
+    },
+    "nose_x": {
+      "negative_replaced": 0,
+      "iqr_clip_lower": 60.0,
+      "iqr_clip_upper": 116.0,
+      "iqr_clip_changed": 22
+    },
+    "nose_y": {
+      "negative_replaced": 0,
+      "iqr_clip_lower": 118.0,
+      "iqr_clip_upper": 153.0,
+      "iqr_clip_changed": 304
+    },
+    "leftmouth_x": {
+      "negative_replaced": 0,
+      "iqr_clip_lower": 57.0,
+      "iqr_clip_upper": 85.0,
+      "iqr_clip_changed": 60
+    },
+    "leftmouth_y": {
+      "negative_replaced": 0,
+      "iqr_clip_lower": 145.0,
+      "iqr_clip_upper": 159.0,
+      "iqr_clip_changed": 1018
+    },
+    "rightmouth_x": {
+      "negative_replaced": 0,
+      "iqr_clip_lower": 88.0,
+      "iqr_clip_upper": 123.0,
+      "iqr_clip_changed": 5
+    },
+    "rightmouth_y": {
+      "negative_replaced": 0,
+      "iqr_clip_lower": 145.0,
+      "iqr_clip_upper": 159.0,
+      "iqr_clip_changed": 963
+    }
+  },
+  "feature_counts": {
+    "attr_features": 39,
+    "geo_features": 12,
+    "stat_features": 3,
+    "candidate_features": 54,
+    "selected_features": 52
+  },
+  "top_smiling_correlations": {
+    "mouth_width": 0.721807,
+    "High_Cheekbones": 0.683497,
+    "eye_mouth_ratio": -0.605997,
+    "Mouth_Slightly_Open": 0.536379,
+    "eye_distance": 0.470636,
+    "positive_attr_count": 0.469297,
+    "nose_to_mouth": -0.394488,
+    "nose_to_eyes": 0.249453,
+    "Rosy_Cheeks": 0.22101,
+    "Oval_Face": 0.205818,
+    "Wearing_Lipstick": 0.181631,
+    "Heavy_Makeup": 0.176627,
+    "Wearing_Earrings": 0.170255,
+    "Attractive": 0.147845,
+    "Male": -0.138366
+  },
+  "output_files": {
+    "merged": "D:\\PythonProject3\\机器学习期末考核\\第9章数据预处理\\processed_data\\celeba_merged_cleaned.csv",
+    "selected": "D:\\PythonProject3\\机器学习期末考核\\第9章数据预处理\\processed_data\\celeba_selected_features.csv",
+    "feature_list": "D:\\PythonProject3\\机器学习期末考核\\第9章数据预处理\\processed_data\\feature_list.txt",
+    "selected_feature_list": "D:\\PythonProject3\\机器学习期末考核\\第9章数据预处理\\processed_data\\selected_feature_list.txt",
+    "feature_groups": "D:\\PythonProject3\\机器学习期末考核\\第9章数据预处理\\processed_data\\feature_groups.json",
+    "selection_report": "D:\\PythonProject3\\机器学习期末考核\\第9章数据预处理\\processed_data\\feature_selection_report.csv"
+  }
+}

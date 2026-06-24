@@ -1,0 +1,18 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# IDE 配置
+.idea/
+.vscode/
+
+# 明确过大的文件：不参与推送
+第9章数据预处理/week13/models/extra_trees_model.pkl
+第9章数据预处理/processed_data/celeba_merged_cleaned.csv
+
+# 本地临时文件
+*.log
+*.tmp
+*.bak
